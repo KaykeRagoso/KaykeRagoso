@@ -1,66 +1,50 @@
-# 🎮 Kayke Ragoso
-### Game Developer | C# & Unity | C++ & Unreal Engine
+# Hi, I'm Kayke 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00A8FF&center=true&vCenter=true&width=650&lines=Game+Developer;C%23+%7C+Unity;C%2B%2B+%7C+Unreal+Engine" />
-</p>
+**Game Developer | C# & Unity**
+📍 Rio de Janeiro, Brazil
 
----
-
-## 👨‍💻 About Me
-
-I'm a Brazilian game developer focused on gameplay programming.
-
-I have a solid foundation in **C# and Unity** (Unity Essentials Pathway and Unity Junior Programmer certified) and I'm now building my skills in **C++ and Unreal Engine**, exploring game architecture, gameplay systems and game mechanics.
-
-- 🎮 Focus: Gameplay programming
-- 💻 Languages: C# (Unity), C++ (learning)
-- 🚀 Engines: Unity, Unreal Engine 5 (learning), GameMaker
-- 🌎 Based in Rio de Janeiro, Brazil
-- 🎯 Goal: Junior or internship role in game development
+I'm building my portfolio as a game developer with **Unity and C#**, publishing my projects on itch.io and looking for my first opportunity in the industry.
 
 ---
 
-## 🕹️ Projects
+## 🛠️ Tech Stack
 
-**Super Pong** — Unity 6, C#
-Pong game with separate Ball, Paddle and GameManager scripts. Expanding it with new mechanics and publishing it on itch.io.
-
-**Sentry Last Stand** — Unity 2D, C#
-Top-down, post-apocalyptic tower defense game.
-
-**PROTESES_DE_GUERRA** — GameMaker (GML), game jam
-Game jam project, currently being ported to Unity.
-
-🎮 More games on [itch.io](https://kayke-ragoso.itch.io/)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🎮 Projects
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,unity,cpp,unreal,visualstudio,git,github,vscode" />
-</p>
+| Project | Description | Status |
+|---|---|---|
+| **Super Pong** | Pong game in Unity 6 with extra mechanics | 🚧 In development |
+
+> More projects and playable builds coming soon on itch.io.
 
 ---
 
-## 🎯 Current Goals
+## 🎓 Education & Certifications
 
-- [x] Unity Essentials Pathway
-- [x] Unity Junior Programmer
-- [ ] Master C++ fundamentals and OOP
-- [ ] Master Unreal Engine fundamentals
-- [ ] Build gameplay systems in C++ and Unreal
-- [ ] Publish original games on itch.io
+- Systems Analysis and Development, Estácio (2022–2025)
+- Unity Junior Programmer (Unity, 2026)
+- Unity Essentials Pathway (Unity, 2025)
+- Foundational C# (freeCodeCamp / Microsoft)
+
+---
+
+## 📚 Currently Learning
+
+- Unity design patterns (State, Observer, Object Pooling)
+- Data structures
+- Optimization and profiling
 
 ---
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/kayke-ragoso/) · [itch.io](https://kayke-ragoso.itch.io/)
-
----
-
-<p align="center">
-  <i>"Every great game starts with a single line of code."</i>
-</p>
+- 💼 [LinkedIn](https://www.linkedin.com/in/kayke-ragoso)
+- 🎮 [itch.io](https://kayke-ragoso.itch.io)

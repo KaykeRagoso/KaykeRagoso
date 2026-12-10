@@ -21,7 +21,7 @@ I'm building my portfolio as a game developer with **Unity and C#**, publishing 
 
 | Project | Description | Status |
 |---|---|---|
-| **Super Pong** | Pong game in Unity 6 with extra mechanics | 🚧 In development |
+| **PROTESES_DE_GUERRA** | Platform game in Game Maker with extra mechanics | ✅ Done |
 
 > More projects and playable builds coming soon on itch.io.
 

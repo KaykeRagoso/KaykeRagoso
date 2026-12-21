@@ -22,6 +22,7 @@ I'm building my portfolio as a game developer with **Unity and C#**, publishing 
 | Project | Description | Status |
 |---|---|---|
 | **PROTESES_DE_GUERRA** | Platform game in Game Maker with extra mechanics | ✅ Done |
+| **Librio** | Librio is a 2D platformer in C (Raylib)| ✅ Done |
 
 > More projects and playable builds coming soon on itch.io.
 
